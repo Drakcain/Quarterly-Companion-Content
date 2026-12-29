@@ -13,6 +13,14 @@ The available collection consists of:
 - Verified, application-compatible content packages.
 - Preserved author, publisher, adaptation, and copyright notices.
 
+## Official application and website
+
+- [Quarterly Companion website](https://qcompanion.pages.dev/)
+- [Android 1.2.3 download, release information and corresponding source](https://qcompanion.pages.dev/android/release-info.html)
+- [iPhone and iPad availability](https://qcompanion.pages.dev/ios/) — current 1.2.3 candidate is not an App Store release.
+
+The 35 quarterly packages and the distribution manifest in this repository are byte-for-byte synchronized with the current approved content origin. No audio or private production stage is included.
+
 ## Content Integrity
 
 Quarterly Companion independently verifies downloaded content against its trusted distribution metadata, including applicable manifests, SHA-256 checksums, package sizes, schemas, and original source identities.
